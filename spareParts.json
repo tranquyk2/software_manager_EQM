@@ -1,0 +1,1046 @@
+[
+  {
+    "Id": "edd3936e-9f66-4c50-914c-b312264fe685",
+    "Name": "CX422",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:46:12.8331872+07:00"
+  },
+  {
+    "Id": "ce011f19-365a-437a-831d-0cc19054f05f",
+    "Name": "DMSG",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:46:37.8118398+07:00"
+  },
+  {
+    "Id": "37698f05-2557-43a3-9114-b10bf19b33bc",
+    "Name": "LS210",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:46:59.3890401+07:00"
+  },
+  {
+    "Id": "aabab41a-8f32-47a0-b10b-730dcc893420",
+    "Name": "BYD100",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:47:36.7692779+07:00"
+  },
+  {
+    "Id": "39509498-baf4-4290-b101-7332ade5ec47",
+    "Name": "D-C73K",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 5,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:47:54.6868468+07:00"
+  },
+  {
+    "Id": "949baef7-09ea-4246-93c7-88c7457ee383",
+    "Name": "CS1-U",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:48:59.1379153+07:00"
+  },
+  {
+    "Id": "07affe00-a0bf-4e0b-af6e-11c68a17e62a",
+    "Name": "CS1-F",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:49:39.1614365+07:00"
+  },
+  {
+    "Id": "83f5cdde-7494-4773-9446-9508d1ba7d66",
+    "Name": "PB-TR7B",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:50:06.9996077+07:00"
+  },
+  {
+    "Id": "fdde1e34-0c1f-463d-a3e8-a497943c4cdd",
+    "Name": "PZ-D12",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 9,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:50:27.3776269+07:00"
+  },
+  {
+    "Id": "e62059c5-7640-400d-ace5-cd2c9e7f944b",
+    "Name": "CS1-F",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 10,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:50:50.7515757+07:00"
+  },
+  {
+    "Id": "bd307261-ca13-4afd-9a5f-810044cf9b49",
+    "Name": "HPJ-A21",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:51:25.9337878+07:00"
+  },
+  {
+    "Id": "a8ebb692-5136-41f5-a457-7d8684f3a75a",
+    "Name": "PN-Y45",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 12,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:51:46.5511186+07:00"
+  },
+  {
+    "Id": "ada80c2e-1ccf-4b9d-890b-96d2af4705c0",
+    "Name": "EE-SX671",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 13,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:52:19.4700614+07:00"
+  },
+  {
+    "Id": "6c1019a0-22ee-4c3d-8fde-c1998027d23d",
+    "Name": "CX-441",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 14,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:52:41.4137614+07:00"
+  },
+  {
+    "Id": "1ea5b498-319c-4658-9ac6-1ba64b5341cb",
+    "Name": "CX-441",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 15,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:53:06.8882019+07:00"
+  },
+  {
+    "Id": "24bab036-4846-41b0-88f9-8ee4da65e16f",
+    "Name": "PB-TL7",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 16,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:53:33.8244993+07:00"
+  },
+  {
+    "Id": "c9847f14-8818-4cf0-b43d-f5cae687f575",
+    "Name": "E3Z-T61-D",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 17,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:54:05.5591012+07:00"
+  },
+  {
+    "Id": "b119232e-03ed-42c1-95ef-8940fa83ffae",
+    "Name": "E3F-DS30C4",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 18,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:54:29.9392887+07:00"
+  },
+  {
+    "Id": "a7ebf9dc-9608-4af5-9f03-8f5e11869412",
+    "Name": "C\u1ED1 \u0111\u1ECBnh Senso",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 19,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:55:13.8856111+07:00"
+  },
+  {
+    "Id": "f6ce4174-c540-4741-9552-360b3d9aac4f",
+    "Name": "\u0110\u1EA7u In",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 20,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:55:35.3185846+07:00"
+  },
+  {
+    "Id": "74b74d2b-272d-470f-aaab-6973adde0733",
+    "Name": "D\u00E2y \u0111o \u0111\u1ED3ng h\u1ED3",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 21,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:56:04.5210006+07:00"
+  },
+  {
+    "Id": "a0b3eaf3-7486-4a79-9919-644ae07faace",
+    "Name": "E3Z-T61-L",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 22,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:56:33.6307212+07:00"
+  },
+  {
+    "Id": "f47986e7-b185-4788-84b8-7265c7d456a2",
+    "Name": "E3F-DS50C4",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 23,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:57:47.1990458+07:00"
+  },
+  {
+    "Id": "a687097a-1dff-4a8f-a3f3-55b5b34f0d13",
+    "Name": "E3F-DS50C4",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 24,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:58:21.3158443+07:00"
+  },
+  {
+    "Id": "005d1743-2f40-42a5-abcf-d33e713d0d66",
+    "Name": "PM-T45",
+    "Quantity": 1,
+    "Location": "A1",
+    "Slot": 25,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:58:40.0203782+07:00"
+  },
+  {
+    "Id": "dadb9ba0-0b9b-4c2a-b64c-e357bdde4605",
+    "Name": "Pin ti\u1EBFp \u0111\u1ECBa",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:59:02.2497751+07:00"
+  },
+  {
+    "Id": "a912f0f0-9079-4e39-80db-91c2eab9776d",
+    "Name": "P100-M3",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T09:59:34.2686443+07:00"
+  },
+  {
+    "Id": "2da55460-8d4d-4612-aaa3-cfeddd149574",
+    "Name": "Pin 1353C 2.0",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:00:05.0133111+07:00"
+  },
+  {
+    "Id": "efe68775-0176-4127-b958-9fcbbfc85aea",
+    "Name": "Pin 1353C 1.5",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:11:05.81576+07:00"
+  },
+  {
+    "Id": "7e6a6c65-0691-4bff-9dc2-ddd252936757",
+    "Name": "V\u1ECF bao pin R100",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 5,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:11:47.3406062+07:00"
+  },
+  {
+    "Id": "5f401f20-5361-4558-94d5-706a8fda77aa",
+    "Name": "Pin P100-Q2",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:12:20.0261458+07:00"
+  },
+  {
+    "Id": "c59b93b0-b48d-4891-984e-5681db369d0c",
+    "Name": "V\u1ECF bao Pin RL75",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:12:45.3594529+07:00"
+  },
+  {
+    "Id": "f47f1dcf-8503-4a1e-83dd-51a2640a564d",
+    "Name": "Pin PH 15Q23L",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:13:16.4954171+07:00"
+  },
+  {
+    "Id": "8ae1f4dc-8e91-4ff7-b4e0-1079045b233c",
+    "Name": "V\u1ECF bao pin PG",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 9,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:13:38.5652194+07:00"
+  },
+  {
+    "Id": "f33344fb-1e6c-47a4-91f3-30ca943be49d",
+    "Name": "Pin t\u1EE5 \u0111\u1EE9ng",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 10,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:13:58.8456685+07:00"
+  },
+  {
+    "Id": "8a9ea838-3afa-4219-88fb-b31489ce0900",
+    "Name": "Pin Connecter",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:14:34.3263194+07:00"
+  },
+  {
+    "Id": "8a3e56fb-a502-42f3-95fa-2740acd12563",
+    "Name": "Ch\u00E2n ch\u1ED1ng PCB",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 12,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:14:56.2798386+07:00"
+  },
+  {
+    "Id": "23c2db82-9edb-43e6-900c-8e80ab65e776",
+    "Name": "Joong \u0110\u1EA7u Cotting",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 13,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:15:44.8202758+07:00"
+  },
+  {
+    "Id": "98b4b5ea-2384-44fa-8098-4bb7ea74875d",
+    "Name": "\u0110\u1EA7u Silicon T\u1ED5ng H\u1EE3p",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 14,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:16:15.2512925+07:00"
+  },
+  {
+    "Id": "8c495080-47ac-4f09-903a-8b5010d05287",
+    "Name": "Joong Silicon M\u00E1y \u0110\u1EA9y",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 15,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:17:01.3415887+07:00"
+  },
+  {
+    "Id": "ae17b216-e8fd-47ac-9cab-51c80478bc12",
+    "Name": "Joong m\u00E1y \u0111\u1EA9y 2",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 16,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:18:26.5816777+07:00"
+  },
+  {
+    "Id": "174b7f4a-72e9-44ed-a7fd-2dbb95c1b167",
+    "Name": "Joong \u0111\u1EA7u silicon 1",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 17,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:18:48.9292476+07:00"
+  },
+  {
+    "Id": "422521bb-3854-4ed5-91ae-358dffb45a67",
+    "Name": "Joong m\u00E1y \u0111\u1EA9y",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 18,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:19:16.2801313+07:00"
+  },
+  {
+    "Id": "bab5063e-fa34-4504-b81d-1912e7f60d6d",
+    "Name": "Joong \u0111\u1EA7u silicon 2",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 19,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:19:45.4282063+07:00"
+  },
+  {
+    "Id": "1756ef9c-5928-4442-ad79-c8248950760f",
+    "Name": "Joong \u0111\u1EA7u silicon 3",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 20,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:20:16.8398637+07:00"
+  },
+  {
+    "Id": "c20c4f4e-88bc-460b-94f1-902a3b3c3178",
+    "Name": "\u0110\u1EA7u silicon 11G",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 21,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:21:17.3004286+07:00"
+  },
+  {
+    "Id": "34394f9d-e056-4185-b7f0-906b20edb7fe",
+    "Name": "\u0110\u1EA7u Silicon 14G",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 22,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:21:46.3532332+07:00"
+  },
+  {
+    "Id": "ab7bafb4-2b35-4ed0-80cc-b18525dac860",
+    "Name": "\u0110\u1EA7u b\u1EAFt v\u00EDt",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 23,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:22:07.148993+07:00"
+  },
+  {
+    "Id": "b4c4d598-13c3-4010-9da4-bb8b4e8e7457",
+    "Name": "P125-H",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 24,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:22:26.888674+07:00"
+  },
+  {
+    "Id": "c8e86b91-8712-4a53-afdc-70663ee0ac7d",
+    "Name": "G265-3.0",
+    "Quantity": 1,
+    "Location": "A2",
+    "Slot": 25,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:24:02.0077361+07:00"
+  },
+  {
+    "Id": "d30cd894-1c69-4ca8-b734-e3a9b40852f7",
+    "Name": "D\u00E2y k\u1EBFt n\u1ED1i ICT",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:24:35.0010806+07:00"
+  },
+  {
+    "Id": "c351822f-0d7a-42e3-a654-4dc33c1ebdc9",
+    "Name": "D\u00E2y k\u1EBFt n\u1ED1i ICT",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:25:04.2709878+07:00"
+  },
+  {
+    "Id": "c65e76e6-2a07-4009-b1bc-b482264d637b",
+    "Name": "D\u00E2y k\u1EBFt n\u1ED1i ICT",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:25:26.8668419+07:00"
+  },
+  {
+    "Id": "78d8fe6f-91bb-4dcb-abd5-f642db86c6c2",
+    "Name": "D\u00E2y c\u00E1p",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:26:14.9964026+07:00"
+  },
+  {
+    "Id": "dcbdf17c-4ac3-45c5-a2c9-c2ceb27e4ee9",
+    "Name": "B\u00E1nh r\u0103ng qu\u1EA3 d\u1EE9a",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:26:48.5584006+07:00"
+  },
+  {
+    "Id": "39ddad40-365d-4183-a9c4-86b2ff859cc0",
+    "Name": "B\u00E1nh r\u0103ng qu\u1EA3 d\u1EE9a",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:27:46.2945214+07:00"
+  },
+  {
+    "Id": "81c9f561-5685-4b2f-84fb-51b6c47b4176",
+    "Name": "V\u00F2ng bi Packing",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:28:22.9783159+07:00"
+  },
+  {
+    "Id": "eda37e6a-d978-4977-b5ab-4990663e3d49",
+    "Name": "V\u00F2ng bi Packing",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 9,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:28:45.0685273+07:00"
+  },
+  {
+    "Id": "00adb502-8d13-4f19-9d16-804e9fe745ae",
+    "Name": "K\u00ECm c\u1EAFt ch\u00E2n Lead",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 10,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:29:07.0347174+07:00"
+  },
+  {
+    "Id": "bfaad8fc-0188-44b4-90e6-05d31a96e125",
+    "Name": "B\u0103ng d\u00EDnh \u0111i\u1EC7n ",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:29:42.9838183+07:00"
+  },
+  {
+    "Id": "ce10febd-a94e-42b5-9404-30ff58a9bb0b",
+    "Name": "B\u0103ng d\u00EDnh \u0111i\u1EC7n ",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 12,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:30:03.5168236+07:00"
+  },
+  {
+    "Id": "1cf3c703-3b52-438e-9fc5-1dcae7ba0b05",
+    "Name": "B\u0103ng tan",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 13,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:30:19.786945+07:00"
+  },
+  {
+    "Id": "09f0d237-05e1-4077-8eb0-1f593316d1c0",
+    "Name": "C\u1EA7u ch\u00EC th\u1EE7y tinh",
+    "Quantity": 1,
+    "Location": "B1",
+    "Slot": 17,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:30:43.459891+07:00"
+  },
+  {
+    "Id": "36b826ed-bf52-49d1-ad9f-ffc54d81e276",
+    "Name": "Van ti\u1EBFt l\u01B0u 8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:32:13.0950063+07:00"
+  },
+  {
+    "Id": "ac23fb9c-7f68-43a0-9f67-c575d4874018",
+    "Name": "Van ti\u1EBFt l\u01B0u 8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:32:40.0995351+07:00"
+  },
+  {
+    "Id": "ba39a63c-b8e8-4dd8-a258-33706731de46",
+    "Name": "Van ti\u1EBFt l\u01B0u 6mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:32:58.8637013+07:00"
+  },
+  {
+    "Id": "bc79b725-3127-4a38-ad26-1028aaf7e09f",
+    "Name": "Van ti\u1EBFt l\u01B0u 4mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:33:19.240422+07:00"
+  },
+  {
+    "Id": "c809e158-535b-42c1-9603-315f5117a81c",
+    "Name": "Van ti\u1EBFt l\u01B0u 1 \u0111\u1EA7u 8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 5,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:33:43.0504157+07:00"
+  },
+  {
+    "Id": "e92ad39c-c922-4ccf-9997-5d8e0c45016e",
+    "Name": "\u0111\u1EA7u n\u1ED1i h\u01A1i  ch\u1EEF Y 8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:34:21.0673501+07:00"
+  },
+  {
+    "Id": "45dc6ff4-2033-48bd-9b1b-d80abd3a482b",
+    "Name": "\u0111\u1EA7u n\u1ED1i h\u01A1i  ch\u1EEF Y 4mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:34:49.834269+07:00"
+  },
+  {
+    "Id": "eface944-10e8-46f3-b124-825e436c169b",
+    "Name": "\u0110\u1EA7u n\u1ED1i h\u01A1i Y 8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:40:32.8921791+07:00"
+  },
+  {
+    "Id": "39cbf64c-757b-44c2-b86e-562efa4380f0",
+    "Name": "\u0111\u1EA7u n\u1ED1i h\u01A1i ch\u1EEF Y 10mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 9,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:41:06.5387651+07:00"
+  },
+  {
+    "Id": "bd35f4c8-285e-48ed-a24d-8311485c7f57",
+    "Name": "\u0110\u1EA7u n\u1ED1i thu kh\u00ED 6-4",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 10,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:41:38.0324973+07:00"
+  },
+  {
+    "Id": "4d91ec63-81cf-4ab5-bfb4-d090478b05b6",
+    "Name": "\u0110\u1EA7u n\u1ED1i thu kh\u00ED 8-6",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:42:14.5423412+07:00"
+  },
+  {
+    "Id": "3eaf01a6-4563-4f42-b094-cff0788df56d",
+    "Name": "Van ti\u1EBFt l\u01B0u 8mm (2)",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 12,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:43:32.3085251+07:00"
+  },
+  {
+    "Id": "26864824-ad8b-4a39-a7c0-c11545ff8e6f",
+    "Name": "Van ti\u1EBFt l\u01B0u 6mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 13,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:44:34.9544272+07:00"
+  },
+  {
+    "Id": "00ba0540-a8d9-414b-8872-27a63285df3f",
+    "Name": "Van ti\u1EBFt l\u01B0u 4mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 14,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:50:02.9729001+07:00"
+  },
+  {
+    "Id": "00113c51-e5dc-49ca-adf6-bf54cb7bbcc2",
+    "Name": "\u0110\u1EA7u n\u1ED1i kh\u00ED 6-8mm",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 15,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:50:46.4617236+07:00"
+  },
+  {
+    "Id": "63808e8f-c4b1-42b6-b2b3-95891a9c9e36",
+    "Name": "Atomat C20",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 16,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:51:15.88537+07:00"
+  },
+  {
+    "Id": "b76e240a-7338-41cc-8d47-86343394a754",
+    "Name": "V\u00F2ng bi LSK 6904",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 17,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:51:51.2236406+07:00"
+  },
+  {
+    "Id": "28cbc3a9-fa80-4506-881e-35ab8b1578eb",
+    "Name": "V\u00F2ng bi F637Z",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 18,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:52:22.4844573+07:00"
+  },
+  {
+    "Id": "8aa56208-c293-46e7-aa09-4af57dfb3350",
+    "Name": "Nh\u00F4ng \u00D8 ",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 19,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:53:11.7704354+07:00"
+  },
+  {
+    "Id": "94464d19-f21c-4594-b372-c47829a5a413",
+    "Name": "Nh\u00F4ng \u00D830",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 20,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:53:47.8730564+07:00"
+  },
+  {
+    "Id": "e6305dc0-f50d-45b2-8c5d-4cfa2b352b9e",
+    "Name": "HLK-PM 03",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 21,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:54:10.4480306+07:00"
+  },
+  {
+    "Id": "b5c4c76a-9c9e-4611-8c3a-55de07e79a90",
+    "Name": "Van ti\u1EBFt l\u01B0u 4mm Ren 1.7",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 22,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:54:37.3979845+07:00"
+  },
+  {
+    "Id": "e46469f7-2412-4e48-b9d2-3b820db61b17",
+    "Name": "\u0110\u00E8n b\u00E1o",
+    "Quantity": 1,
+    "Location": "B2",
+    "Slot": 23,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:54:56.7870984+07:00"
+  },
+  {
+    "Id": "7f5bec24-3e65-49ec-8bac-f5b775287205",
+    "Name": "Relay 24V 8 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:55:34.975026+07:00"
+  },
+  {
+    "Id": "b76bf3ba-fec8-4e09-8666-7f215e9cdbc9",
+    "Name": "4V130C-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 1,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:56:04.4831667+07:00"
+  },
+  {
+    "Id": "78e09103-7e89-4e31-bd36-e875cbca7d25",
+    "Name": "4V130C-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:56:23.3362308+07:00"
+  },
+  {
+    "Id": "9c857099-010f-446b-abb8-3bd0c3da76e6",
+    "Name": "4V130C-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:56:43.0980212+07:00"
+  },
+  {
+    "Id": "6fd32e12-7180-43be-8936-8a256fdbb15b",
+    "Name": "4V120-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:57:03.3863269+07:00"
+  },
+  {
+    "Id": "0fb1eab8-5287-4459-a71f-e6d076d6ab73",
+    "Name": "4V120-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 5,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:57:23.4685949+07:00"
+  },
+  {
+    "Id": "4c249223-c54d-4e6a-ab76-32aa773deb44",
+    "Name": "4V210-08",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:57:42.907728+07:00"
+  },
+  {
+    "Id": "c6578ce2-f9fd-438d-baf9-076a42e45f46",
+    "Name": "3V210-08-NC",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:58:04.7859519+07:00"
+  },
+  {
+    "Id": "1452c45c-c12e-4df2-a98a-64c2181c54ae",
+    "Name": "4V 110-06",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:58:30.0507477+07:00"
+  },
+  {
+    "Id": "c2cfb944-4b93-434e-b561-a2e2136cb7ac",
+    "Name": "DC 24V 3.0W",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 9,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:59:03.0444381+07:00"
+  },
+  {
+    "Id": "77c1ae8b-9639-400b-83db-cbc054eaefde",
+    "Name": "4V-220-08",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 10,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:59:23.4724903+07:00"
+  },
+  {
+    "Id": "2ff142d0-87d4-435b-8dc3-3ca9950e95a5",
+    "Name": "3V 210-08 NC",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T10:59:54.8698967+07:00"
+  },
+  {
+    "Id": "e181fbce-c4c1-44c1-81f5-b9aa32eea83c",
+    "Name": "3V 210-08 NC",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 12,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:00:28.763367+07:00"
+  },
+  {
+    "Id": "4a5084ce-57f9-4df8-b02f-9dcf412558a5",
+    "Name": "QCKR25X30S",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 13,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:00:52.6639438+07:00"
+  },
+  {
+    "Id": "474f279a-650c-41c4-b1a6-7b7d778d0d4f",
+    "Name": "QCKR25X30S",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 14,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:01:13.708504+07:00"
+  },
+  {
+    "Id": "91811853-9f3e-400d-a2ca-58ba1519f124",
+    "Name": "4V220-08",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 15,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:01:41.2306693+07:00"
+  },
+  {
+    "Id": "72b0d7e3-48e3-4fe2-9624-b5531d1ba137",
+    "Name": "GPRL 0006 M",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 16,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:02:14.8278563+07:00"
+  },
+  {
+    "Id": "a4d900ba-4745-4d80-afcd-10d6eeb66b3b",
+    "Name": "J-TN10-30",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 17,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:02:44.4132757+07:00"
+  },
+  {
+    "Id": "3d2eb7ee-59d0-41de-99cd-10e353021682",
+    "Name": "DHC, LR05 \u0110\u1ED3ng h\u1ED3",
+    "Quantity": 1,
+    "Location": "C1",
+    "Slot": 18,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:03:31.0439907+07:00"
+  },
+  {
+    "Id": "799aaa81-7e90-4bf2-9c42-3804f84b66b6",
+    "Name": "Relay 24V 14 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 2,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:04:05.9507227+07:00"
+  },
+  {
+    "Id": "47ce37dd-e33d-48a5-bc0a-50a1c5272574",
+    "Name": "Relay 12V 8 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 3,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:07:16.7856389+07:00"
+  },
+  {
+    "Id": "c1b653d1-33cc-40cd-a73a-6ae3e643ab9a",
+    "Name": "Relay 24V",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 4,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:07:42.5219743+07:00"
+  },
+  {
+    "Id": "b67ea873-d708-4296-8f0c-0562a4ba2e98",
+    "Name": "Relay Sock ",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 5,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:08:11.9688601+07:00"
+  },
+  {
+    "Id": "9a898624-b6a5-4471-8c52-cb7a154df181",
+    "Name": "Relay b\u00E1n d\u1EABn ",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 6,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:08:45.6732251+07:00"
+  },
+  {
+    "Id": "26c63777-b690-49e6-aefb-4a7f307f5ecc",
+    "Name": "Relay 4 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 7,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:09:14.6407895+07:00"
+  },
+  {
+    "Id": "6ad45e4e-7771-4c34-ab29-3744b1cc1687",
+    "Name": "\u0110\u1EBF Relay 4 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 8,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:09:39.3224377+07:00"
+  },
+  {
+    "Id": "3d88ce57-ccef-439f-ae29-bda768b0981c",
+    "Name": "\u0110\u1EBF relay 8 ch\u00E2n",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 11,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:10:14.3101146+07:00"
+  },
+  {
+    "Id": "37689629-62ff-412b-81c2-97f023a33784",
+    "Name": "N\u00FAt b\u1EA5m Start",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 14,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:17:15.4894243+07:00"
+  },
+  {
+    "Id": "45731472-232c-40ed-9192-b29ec2776551",
+    "Name": "Jack b\u1EAFp chu\u1ED1i",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 20,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:17:45.9186082+07:00"
+  },
+  {
+    "Id": "7d72c583-6b01-44c7-b172-51608646d1f3",
+    "Name": "Ch\u00E2n ch\u1ED1ng ICT h\u00E0ng th\u01B0\u1EDDng",
+    "Quantity": 1,
+    "Location": "C2",
+    "Slot": 23,
+    "ImagePath": "",
+    "CreatedDate": "2026-02-23T11:18:21.5001674+07:00"
+  }
+]
